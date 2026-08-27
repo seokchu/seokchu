@@ -10,7 +10,7 @@
   
   ## 👀 About Me
   #### :raising_hand: i'm Hyeonseok Jang.<br/>
-  #### :fire: I aim to become an information security professional.<br/>
+  #### :fire: I'm studying about Quantum Information.<br/>
   #### :mortar_board: Bachelor of computer engineering, Hanbat National University(HBNU)
   <br/>
   <br/>
