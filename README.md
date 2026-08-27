@@ -17,6 +17,8 @@
 
 ## 📢 Media Mentions
 
+- **충청메일**
+  - [기사 바로가기](https://www.ccdn.co.kr/news/articleView.html?idxno=1095066)
 - **로컬투데이**
   - [기사 바로가기](https://www.localtoday.co.kr/news/articleView.html?idxno=328094)
 - **이슈메이커**
