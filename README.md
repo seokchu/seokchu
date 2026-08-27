@@ -9,7 +9,7 @@
   <!--Body-->
   
   ## 👀 About Me
-  #### :raising_hand: i'm Hyeonseok Jang.<br/>
+  #### :raising_hand: I'm Hyeonseok Jang.<br/>
   #### :fire: I'm studying about Quantum Information.<br/>
   #### :mortar_board: Bachelor of computer engineering, Hanbat National University(HBNU)
   <br/>
