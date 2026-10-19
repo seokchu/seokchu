@@ -41,6 +41,11 @@
   <tbody>
     <tr>
       <td>2026</td>
+      <td>H-UP 포트폴리오 경진대회</td>
+      <td>우수상 수상</td>
+    </tr>
+    <tr>
+      <td>2026</td>
       <td>IJCAI 2026 Workshop on GLOW</td>
       <td>When Curriculum Becomes Critical: Automated Physics-Grounded Task Progressions for Open Quantum Control(2저자)</td>
     </tr>
